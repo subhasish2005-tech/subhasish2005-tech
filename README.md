@@ -1,16 +1,19 @@
 # Hi, I'm Subhasish Mahapatra 👋
 
-## 👨‍💻 About Me
-- 🌱 Aspiring Python Developer
-- 📚 Currently learning Python, Git & GitHub
-- 🎯 Interested in Software Development
-- 💼 Open to Internship and Entry-Level Opportunities
+## About Me
+- 🎓 B.Sc. Computer Science Student
+- 💻 Currently learning HTML, CSS & JavaScript
+- 🌱 Learning Git & GitHub
+- 🚀 Interested in Front-End Web Development
+- 📫 Open to Internship & Entry-Level Opportunities
 
-## 🛠️ Skills
-- Python
+## Skills
+- HTML
+- CSS
+- JavaScript
 - Git
 - GitHub
 
-## 📫 Connect with Me
-- LinkedIn: linkedin.com/in/subhasish-mahapatra-871227377
+## Connect with Me
+- LinkedIn: https://linkedin.com/in/subhasish-mahapatra-871227377/
 - Email: subhasishmahapatra2005@gmail.com
